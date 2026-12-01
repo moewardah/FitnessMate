@@ -1,8 +1,26 @@
-# React + Vite
+# FitnessMate
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A front-end prototype of a fitness and diet tracking app, built for a university software engineering course (SE-408). It focuses on the UI and navigation flow; there's no backend, and the data shown is placeholder data.
 
-Currently, two official plugins are available:
+## Screens
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- **Login**
+- **Home:** daily overview with progress bars
+- **Diet**
+  - Meal tracker: log breakfast, lunch, dinner and snacks
+  - Macros breakdown
+  - Water intake tracker
+  - Weekly meal planner, per day
+- **Watch:** connected-watch view and your events
+- **Profile:** user information, goals, health data, preferences, account settings and history
+
+## Tech
+
+React · Vite · React Router (nested routes) · CSS Modules
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
